@@ -19,4 +19,4 @@ To generate the other sizes, run `ionic resources` in the root of the git repo.
 
 # References
 
-[Ionic Blog - Automating icons and splash screens][http://blog.ionic.io/automating-icons-and-splash-screens/]
+(Ionic Blog - Automating icons and splash screens)[http://blog.ionic.io/automating-icons-and-splash-screens/]
